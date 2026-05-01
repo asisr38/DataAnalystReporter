@@ -1,0 +1,21 @@
+<svg width="96" height="96" viewBox="0 0 96 96" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Data Analyst Reporter mark</title>
+  <desc id="desc">A rounded square logo with a report page, bar chart, and insight spark.</desc>
+  <rect width="96" height="96" rx="22" fill="url(#bg)"/>
+  <path d="M29 20H58L71 33V72C71 76.4183 67.4183 80 63 80H29C24.5817 80 21 76.4183 21 72V28C21 23.5817 24.5817 20 29 20Z" fill="white" fill-opacity="0.96"/>
+  <path d="M58 20V31C58 32.6569 59.3431 34 61 34H71" fill="#DBEAFE"/>
+  <path d="M33 63V52" stroke="#2563EB" stroke-width="6" stroke-linecap="round"/>
+  <path d="M46 63V42" stroke="#0F766E" stroke-width="6" stroke-linecap="round"/>
+  <path d="M59 63V47" stroke="#D97706" stroke-width="6" stroke-linecap="round"/>
+  <path d="M32 34H49" stroke="#172033" stroke-opacity="0.22" stroke-width="4" stroke-linecap="round"/>
+  <path d="M32 43H42" stroke="#172033" stroke-opacity="0.16" stroke-width="4" stroke-linecap="round"/>
+  <path d="M72 17L74.8 24.2L82 27L74.8 29.8L72 37L69.2 29.8L62 27L69.2 24.2L72 17Z" fill="#F8FAFC"/>
+  <path d="M72 17L74.8 24.2L82 27L74.8 29.8L72 37L69.2 29.8L62 27L69.2 24.2L72 17Z" stroke="#7C3AED" stroke-width="2" stroke-linejoin="round"/>
+  <defs>
+    <linearGradient id="bg" x1="14" y1="10" x2="84" y2="88" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2563EB"/>
+      <stop offset="0.52" stop-color="#7C3AED"/>
+      <stop offset="1" stop-color="#0F766E"/>
+    </linearGradient>
+  </defs>
+</svg>

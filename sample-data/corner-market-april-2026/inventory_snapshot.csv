@@ -1,0 +1,26 @@
+snapshot_date,item_sku,item_name,category,subcategory,current_stock,reorder_point,reorder_quantity,unit_cost,retail_price,vendor,days_since_last_sale,spoilage_risk,status
+2026-04-30,DAI-MILK-1GAL,Organic Whole Milk 1 gal,Dairy,Milk,22,28,48,3.42,5.49,Metro Foods Wholesale,0,high,reorder
+2026-04-30,DAI-EGGS-12,Free Range Eggs 12 ct,Dairy,Eggs,18,24,36,3.58,5.79,Metro Foods Wholesale,1,medium,reorder
+2026-04-30,DAI-YOG-GRK,Greek Yogurt,Dairy,Yogurt,44,30,60,0.92,1.89,Metro Foods Wholesale,3,high,healthy
+2026-04-30,BAK-BREAD-SOUR,Sourdough Bread,Bakery,Bread,12,18,36,2.18,5.99,Local Bakehouse,5,high,reorder
+2026-04-30,BAK-BAGEL-6,Plain Bagels 6 ct,Bakery,Bagels,34,18,30,1.88,4.49,Local Bakehouse,13,high,promote
+2026-04-30,BAK-MUFFIN-BLUE,Blueberry Muffin,Bakery,Muffins,20,14,28,1.06,2.99,Local Bakehouse,7,high,promote
+2026-04-30,PRO-BANANA-LB,Bananas,Produce,Fruit,31,45,80,0.34,0.69,Fresh Valley Produce,4,high,reorder
+2026-04-30,PRO-APPLE-HC,Honeycrisp Apples lb,Produce,Fruit,58,40,70,1.04,1.99,Fresh Valley Produce,6,medium,healthy
+2026-04-30,PRO-SPINACH-5,Baby Spinach 5 oz,Produce,Greens,16,22,36,1.88,3.99,Fresh Valley Produce,9,high,promote
+2026-04-30,PRO-AVOCADO-EA,Avocado,Produce,Fruit,39,30,50,0.82,1.49,Fresh Valley Produce,11,high,promote
+2026-04-30,MEA-CHICK-BRST,Chicken Breast lb,Meat,Poultry,14,20,35,5.74,8.99,Metro Foods Wholesale,0,high,reorder
+2026-04-30,MEA-GROUND-BEEF,Ground Beef lb,Meat,Beef,17,18,32,5.08,7.99,Metro Foods Wholesale,4,high,reorder
+2026-04-30,MEA-SALMON-LB,Atlantic Salmon lb,Meat,Seafood,7,10,18,9.74,14.99,Metro Foods Wholesale,2,high,reorder
+2026-04-30,PRE-SAND-TURK,Turkey Sandwich,Prepared Foods,Sandwiches,9,16,28,3.42,7.99,In House Kitchen,0,high,reorder
+2026-04-30,PRE-SALAD-CAESAR,Caesar Salad Kit,Prepared Foods,Salads,11,18,32,2.93,5.99,In House Kitchen,2,high,reorder
+2026-04-30,SNK-CHIPS-KET,Kettle Chips 8 oz,Snacks,Chips,72,36,60,1.83,4.29,Metro Foods Wholesale,7,low,healthy
+2026-04-30,SNK-COOKIE-CHOC,Chocolate Chip Cookies,Snacks,Cookies,41,24,48,2.15,4.99,Metro Foods Wholesale,1,medium,healthy
+2026-04-30,FRO-ICECRM-VAN,Vanilla Ice Cream,Frozen,Dessert,13,16,30,3.91,6.99,Metro Foods Wholesale,5,low,reorder
+2026-04-30,FRO-PIZZA-PEP,Frozen Pepperoni Pizza,Frozen,Pizza,19,18,36,4.92,8.49,Metro Foods Wholesale,6,low,healthy
+2026-04-30,PAN-COFFEE-12,Ground Coffee 12 oz,Pantry,Coffee,27,20,40,6.72,12.99,Metro Foods Wholesale,2,low,healthy
+2026-04-30,HOU-DETER-64,Laundry Detergent 64 oz,Household,Laundry,46,16,24,8.36,13.99,Metro Foods Wholesale,3,low,healthy
+2026-04-30,HOU-PAPER-TOW,Paper Towels 6 pk,Household,Paper Goods,12,14,28,6.21,10.99,Metro Foods Wholesale,9,low,reorder
+2026-04-30,BEV-SPARK-12,Sparkling Water 12 pk,Beverages,Water,23,26,48,3.62,6.49,Metro Foods Wholesale,3,low,reorder
+2026-04-30,BEV-SODA-2L,Cola 2 liter,Beverages,Soda,64,32,72,1.08,2.49,Metro Foods Wholesale,10,low,healthy
+2026-04-30,BEV-BEER-IPA6,Local IPA 6 pk,Beverages,Beer,18,24,48,7.25,11.99,Local Beverage Distributor,1,low,reorder

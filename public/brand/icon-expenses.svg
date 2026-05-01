@@ -1,0 +1,8 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title">
+  <title id="title">Expenses icon</title>
+  <rect width="64" height="64" rx="16" fill="#FEF3C7"/>
+  <path d="M22 16H42C45.3137 16 48 18.6863 48 22V48L42 44L36 48L30 44L24 48L18 44V22C18 18.6863 20.6863 16 24 16H22Z" fill="white"/>
+  <path d="M27 27H39" stroke="#D97706" stroke-width="4" stroke-linecap="round"/>
+  <path d="M27 36H37" stroke="#D97706" stroke-width="4" stroke-linecap="round"/>
+  <path d="M22 16H42C45.3137 16 48 18.6863 48 22V48L42 44L36 48L30 44L24 48L18 44V22C18 18.6863 20.6863 16 24 16H22Z" stroke="#D97706" stroke-width="3" stroke-linejoin="round"/>
+</svg>

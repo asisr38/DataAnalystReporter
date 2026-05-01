@@ -1,0 +1,96 @@
+transaction_id,sold_at,business_date,register_id,cashier,item_sku,item_name,category,subcategory,quantity,unit_price,unit_cost,discount_amount,tax_amount,payment_method,sales_channel
+CM-20260401-0001,2026-04-01 07:42:13,2026-04-01,R1,Maria,DAI-MILK-1GAL,Organic Whole Milk 1 gal,Dairy,Milk,2,5.49,3.42,0.00,0.00,card,in_store
+CM-20260401-0002,2026-04-01 08:15:44,2026-04-01,R1,Maria,BAK-BREAD-SOUR,Sourdough Bread,Bakery,Bread,1,5.99,2.18,0.00,0.00,cash,in_store
+CM-20260401-0003,2026-04-01 12:28:09,2026-04-01,R2,Jamal,PRO-BANANA-LB,Bananas,Produce,Fruit,6,0.69,0.34,0.00,0.00,card,in_store
+CM-20260401-0004,2026-04-01 17:53:27,2026-04-01,R2,Jamal,MEA-CHICK-BRST,Chicken Breast lb,Meat,Poultry,3,8.99,5.74,0.00,0.00,card,in_store
+CM-20260402-0005,2026-04-02 09:11:38,2026-04-02,R1,Maria,DAI-EGGS-12,Free Range Eggs 12 ct,Dairy,Eggs,2,5.79,3.58,0.00,0.00,card,in_store
+CM-20260402-0006,2026-04-02 10:05:22,2026-04-02,R1,Maria,PRO-APPLE-HC,Honeycrisp Apples lb,Produce,Fruit,4,1.99,1.04,0.00,0.00,cash,in_store
+CM-20260402-0007,2026-04-02 13:44:01,2026-04-02,R2,Jamal,SNK-CHIPS-KET,Kettle Chips 8 oz,Snacks,Chips,3,4.29,1.83,1.00,0.00,card,in_store
+CM-20260402-0008,2026-04-02 18:20:35,2026-04-02,R2,Jamal,FRO-ICECRM-VAN,Vanilla Ice Cream,Frozen,Dessert,2,6.99,3.91,0.00,0.00,card,in_store
+CM-20260403-0009,2026-04-03 07:58:50,2026-04-03,R1,Maria,PAN-COFFEE-12,Ground Coffee 12 oz,Pantry,Coffee,1,12.99,6.72,0.00,0.00,card,in_store
+CM-20260403-0010,2026-04-03 11:23:14,2026-04-03,R1,Maria,DAI-YOG-GRK,Greek Yogurt,Dairy,Yogurt,5,1.89,0.92,0.00,0.00,online,pickup
+CM-20260403-0011,2026-04-03 15:49:02,2026-04-03,R2,Jamal,HOU-DETER-64,Laundry Detergent 64 oz,Household,Laundry,1,13.99,8.36,0.00,0.86,card,in_store
+CM-20260403-0012,2026-04-03 19:04:45,2026-04-03,R2,Jamal,BEV-SPARK-12,Sparkling Water 12 pk,Beverages,Water,2,6.49,3.62,0.00,0.00,card,in_store
+CM-20260404-0013,2026-04-04 08:37:28,2026-04-04,R1,Anika,BAK-BAGEL-6,Plain Bagels 6 ct,Bakery,Bagels,3,4.49,1.88,0.00,0.00,card,in_store
+CM-20260404-0014,2026-04-04 10:52:16,2026-04-04,R1,Anika,PRO-SPINACH-5,Baby Spinach 5 oz,Produce,Greens,2,3.99,1.88,0.50,0.00,cash,in_store
+CM-20260404-0015,2026-04-04 14:18:07,2026-04-04,R2,Jamal,MEA-SALMON-LB,Atlantic Salmon lb,Meat,Seafood,2,14.99,9.74,0.00,0.00,card,in_store
+CM-20260404-0016,2026-04-04 18:41:59,2026-04-04,R2,Jamal,PRE-SALAD-CAESAR,Caesar Salad Kit,Prepared Foods,Salads,4,5.99,2.93,0.00,0.00,card,in_store
+CM-20260405-0017,2026-04-05 09:29:42,2026-04-05,R1,Maria,DAI-MILK-1GAL,Organic Whole Milk 1 gal,Dairy,Milk,3,5.49,3.42,0.00,0.00,card,in_store
+CM-20260405-0018,2026-04-05 12:02:33,2026-04-05,R1,Maria,PRO-BANANA-LB,Bananas,Produce,Fruit,8,0.69,0.34,0.00,0.00,cash,in_store
+CM-20260405-0019,2026-04-05 16:27:18,2026-04-05,R2,Jamal,SNK-COOKIE-CHOC,Chocolate Chip Cookies,Snacks,Cookies,2,4.99,2.15,0.00,0.00,card,in_store
+CM-20260405-0020,2026-04-05 20:12:07,2026-04-05,R2,Jamal,BEV-SODA-2L,Cola 2 liter,Beverages,Soda,5,2.49,1.08,0.00,0.00,card,in_store
+CM-20260406-0021,2026-04-06 08:04:23,2026-04-06,R1,Maria,DAI-EGGS-12,Free Range Eggs 12 ct,Dairy,Eggs,4,5.79,3.58,0.00,0.00,card,in_store
+CM-20260406-0022,2026-04-06 12:38:47,2026-04-06,R2,Jamal,PRE-SAND-TURK,Turkey Sandwich,Prepared Foods,Sandwiches,7,7.99,3.42,0.00,0.00,online,delivery
+CM-20260406-0023,2026-04-06 17:14:31,2026-04-06,R2,Jamal,MEA-CHICK-BRST,Chicken Breast lb,Meat,Poultry,4,8.99,5.74,0.00,0.00,card,in_store
+CM-20260407-0024,2026-04-07 07:31:08,2026-04-07,R1,Maria,PAN-COFFEE-12,Ground Coffee 12 oz,Pantry,Coffee,2,12.99,6.72,0.00,0.00,card,in_store
+CM-20260407-0025,2026-04-07 10:19:55,2026-04-07,R1,Maria,BAK-BREAD-SOUR,Sourdough Bread,Bakery,Bread,4,5.99,2.18,0.00,0.00,cash,in_store
+CM-20260407-0026,2026-04-07 16:08:12,2026-04-07,R2,Jamal,FRO-PIZZA-PEP,Frozen Pepperoni Pizza,Frozen,Pizza,3,8.49,4.92,0.00,0.00,card,in_store
+CM-20260408-0027,2026-04-08 08:44:03,2026-04-08,R1,Anika,DAI-YOG-GRK,Greek Yogurt,Dairy,Yogurt,8,1.89,0.92,0.00,0.00,card,in_store
+CM-20260408-0028,2026-04-08 13:25:37,2026-04-08,R2,Jamal,PRO-AVOCADO-EA,Avocado,Produce,Fruit,6,1.49,0.82,0.00,0.00,cash,in_store
+CM-20260408-0029,2026-04-08 18:56:49,2026-04-08,R2,Jamal,HOU-PAPER-TOW,Paper Towels 6 pk,Household,Paper Goods,1,10.99,6.21,0.00,0.68,card,in_store
+CM-20260409-0030,2026-04-09 09:16:26,2026-04-09,R1,Maria,DAI-MILK-1GAL,Organic Whole Milk 1 gal,Dairy,Milk,4,5.49,3.42,0.00,0.00,card,in_store
+CM-20260409-0031,2026-04-09 12:11:04,2026-04-09,R1,Maria,PRE-SALAD-CAESAR,Caesar Salad Kit,Prepared Foods,Salads,6,5.99,2.93,0.00,0.00,online,pickup
+CM-20260409-0032,2026-04-09 17:42:30,2026-04-09,R2,Jamal,MEA-GROUND-BEEF,Ground Beef lb,Meat,Beef,5,7.99,5.08,0.00,0.00,card,in_store
+CM-20260410-0033,2026-04-10 07:56:11,2026-04-10,R1,Maria,BAK-MUFFIN-BLUE,Blueberry Muffin,Bakery,Muffins,9,2.99,1.06,0.00,0.00,card,in_store
+CM-20260410-0034,2026-04-10 11:47:22,2026-04-10,R1,Maria,PRO-APPLE-HC,Honeycrisp Apples lb,Produce,Fruit,7,1.99,1.04,0.00,0.00,cash,in_store
+CM-20260410-0035,2026-04-10 19:26:44,2026-04-10,R2,Jamal,BEV-BEER-IPA6,Local IPA 6 pk,Beverages,Beer,3,11.99,7.25,0.00,1.85,card,in_store
+CM-20260411-0036,2026-04-11 10:03:39,2026-04-11,R1,Anika,DAI-EGGS-12,Free Range Eggs 12 ct,Dairy,Eggs,5,5.79,3.58,0.00,0.00,card,in_store
+CM-20260411-0037,2026-04-11 14:21:05,2026-04-11,R2,Jamal,SNK-CHIPS-KET,Kettle Chips 8 oz,Snacks,Chips,8,4.29,1.83,2.00,0.00,card,in_store
+CM-20260411-0038,2026-04-11 18:17:50,2026-04-11,R2,Jamal,FRO-ICECRM-VAN,Vanilla Ice Cream,Frozen,Dessert,5,6.99,3.91,0.00,0.00,card,in_store
+CM-20260412-0039,2026-04-12 09:32:41,2026-04-12,R1,Maria,BAK-BREAD-SOUR,Sourdough Bread,Bakery,Bread,6,5.99,2.18,0.00,0.00,cash,in_store
+CM-20260412-0040,2026-04-12 12:40:19,2026-04-12,R1,Maria,PRE-SAND-TURK,Turkey Sandwich,Prepared Foods,Sandwiches,10,7.99,3.42,0.00,0.00,online,delivery
+CM-20260412-0041,2026-04-12 17:58:03,2026-04-12,R2,Jamal,MEA-SALMON-LB,Atlantic Salmon lb,Meat,Seafood,3,14.99,9.74,0.00,0.00,card,in_store
+CM-20260413-0042,2026-04-13 08:18:45,2026-04-13,R1,Maria,DAI-MILK-1GAL,Organic Whole Milk 1 gal,Dairy,Milk,5,5.49,3.42,0.00,0.00,card,in_store
+CM-20260413-0043,2026-04-13 13:33:28,2026-04-13,R2,Jamal,PRO-SPINACH-5,Baby Spinach 5 oz,Produce,Greens,5,3.99,1.88,0.00,0.00,card,in_store
+CM-20260413-0044,2026-04-13 19:12:12,2026-04-13,R2,Jamal,HOU-DETER-64,Laundry Detergent 64 oz,Household,Laundry,2,13.99,8.36,0.00,1.72,card,in_store
+CM-20260414-0045,2026-04-14 07:47:09,2026-04-14,R1,Maria,PAN-COFFEE-12,Ground Coffee 12 oz,Pantry,Coffee,3,12.99,6.72,0.00,0.00,card,in_store
+CM-20260414-0046,2026-04-14 11:59:31,2026-04-14,R1,Maria,DAI-YOG-GRK,Greek Yogurt,Dairy,Yogurt,9,1.89,0.92,0.00,0.00,cash,in_store
+CM-20260414-0047,2026-04-14 16:44:57,2026-04-14,R2,Jamal,BEV-SPARK-12,Sparkling Water 12 pk,Beverages,Water,4,6.49,3.62,0.00,0.00,card,in_store
+CM-20260415-0048,2026-04-15 08:09:20,2026-04-15,R1,Anika,DAI-EGGS-12,Free Range Eggs 12 ct,Dairy,Eggs,6,5.79,3.58,0.00,0.00,card,in_store
+CM-20260415-0049,2026-04-15 12:26:49,2026-04-15,R2,Jamal,PRE-SALAD-CAESAR,Caesar Salad Kit,Prepared Foods,Salads,8,5.99,2.93,1.00,0.00,online,pickup
+CM-20260415-0050,2026-04-15 18:35:33,2026-04-15,R2,Jamal,MEA-CHICK-BRST,Chicken Breast lb,Meat,Poultry,6,8.99,5.74,0.00,0.00,card,in_store
+CM-20260416-0051,2026-04-16 09:02:14,2026-04-16,R1,Maria,PRO-BANANA-LB,Bananas,Produce,Fruit,12,0.69,0.34,0.00,0.00,cash,in_store
+CM-20260416-0052,2026-04-16 15:18:42,2026-04-16,R2,Jamal,FRO-PIZZA-PEP,Frozen Pepperoni Pizza,Frozen,Pizza,5,8.49,4.92,0.00,0.00,card,in_store
+CM-20260416-0053,2026-04-16 20:06:10,2026-04-16,R2,Jamal,BEV-BEER-IPA6,Local IPA 6 pk,Beverages,Beer,4,11.99,7.25,0.00,2.46,card,in_store
+CM-20260417-0054,2026-04-17 08:29:05,2026-04-17,R1,Maria,BAK-BAGEL-6,Plain Bagels 6 ct,Bakery,Bagels,5,4.49,1.88,0.00,0.00,card,in_store
+CM-20260417-0055,2026-04-17 13:07:36,2026-04-17,R2,Jamal,PRE-SAND-TURK,Turkey Sandwich,Prepared Foods,Sandwiches,13,7.99,3.42,0.00,0.00,online,delivery
+CM-20260417-0056,2026-04-17 18:55:24,2026-04-17,R2,Jamal,MEA-GROUND-BEEF,Ground Beef lb,Meat,Beef,7,7.99,5.08,0.00,0.00,card,in_store
+CM-20260418-0057,2026-04-18 10:14:52,2026-04-18,R1,Anika,DAI-MILK-1GAL,Organic Whole Milk 1 gal,Dairy,Milk,6,5.49,3.42,0.00,0.00,card,in_store
+CM-20260418-0058,2026-04-18 14:36:18,2026-04-18,R2,Jamal,SNK-COOKIE-CHOC,Chocolate Chip Cookies,Snacks,Cookies,6,4.99,2.15,0.00,0.00,card,in_store
+CM-20260418-0059,2026-04-18 19:22:02,2026-04-18,R2,Jamal,FRO-ICECRM-VAN,Vanilla Ice Cream,Frozen,Dessert,7,6.99,3.91,0.00,0.00,card,in_store
+CM-20260419-0060,2026-04-19 09:50:34,2026-04-19,R1,Maria,PRO-AVOCADO-EA,Avocado,Produce,Fruit,10,1.49,0.82,0.00,0.00,cash,in_store
+CM-20260419-0061,2026-04-19 13:18:22,2026-04-19,R2,Jamal,BAK-BREAD-SOUR,Sourdough Bread,Bakery,Bread,8,5.99,2.18,0.00,0.00,card,in_store
+CM-20260419-0062,2026-04-19 17:03:44,2026-04-19,R2,Jamal,MEA-SALMON-LB,Atlantic Salmon lb,Meat,Seafood,4,14.99,9.74,0.00,0.00,card,in_store
+CM-20260420-0063,2026-04-20 08:12:17,2026-04-20,R1,Maria,DAI-YOG-GRK,Greek Yogurt,Dairy,Yogurt,11,1.89,0.92,0.00,0.00,card,in_store
+CM-20260420-0064,2026-04-20 12:54:51,2026-04-20,R1,Maria,PRE-SALAD-CAESAR,Caesar Salad Kit,Prepared Foods,Salads,10,5.99,2.93,0.00,0.00,online,pickup
+CM-20260420-0065,2026-04-20 18:43:27,2026-04-20,R2,Jamal,BEV-SODA-2L,Cola 2 liter,Beverages,Soda,9,2.49,1.08,0.00,0.00,card,in_store
+CM-20260421-0066,2026-04-21 07:36:59,2026-04-21,R1,Maria,PAN-COFFEE-12,Ground Coffee 12 oz,Pantry,Coffee,4,12.99,6.72,0.00,0.00,card,in_store
+CM-20260421-0067,2026-04-21 11:22:35,2026-04-21,R1,Maria,PRO-SPINACH-5,Baby Spinach 5 oz,Produce,Greens,6,3.99,1.88,0.00,0.00,cash,in_store
+CM-20260421-0068,2026-04-21 17:57:09,2026-04-21,R2,Jamal,HOU-PAPER-TOW,Paper Towels 6 pk,Household,Paper Goods,3,10.99,6.21,0.00,2.03,card,in_store
+CM-20260422-0069,2026-04-22 08:22:01,2026-04-22,R1,Anika,DAI-EGGS-12,Free Range Eggs 12 ct,Dairy,Eggs,8,5.79,3.58,0.00,0.00,card,in_store
+CM-20260422-0070,2026-04-22 12:15:13,2026-04-22,R2,Jamal,PRE-SAND-TURK,Turkey Sandwich,Prepared Foods,Sandwiches,16,7.99,3.42,0.00,0.00,online,delivery
+CM-20260422-0071,2026-04-22 19:31:46,2026-04-22,R2,Jamal,BEV-BEER-IPA6,Local IPA 6 pk,Beverages,Beer,5,11.99,7.25,0.00,3.08,card,in_store
+CM-20260423-0072,2026-04-23 09:06:30,2026-04-23,R1,Maria,BAK-MUFFIN-BLUE,Blueberry Muffin,Bakery,Muffins,12,2.99,1.06,0.00,0.00,card,in_store
+CM-20260423-0073,2026-04-23 14:42:03,2026-04-23,R2,Jamal,SNK-CHIPS-KET,Kettle Chips 8 oz,Snacks,Chips,11,4.29,1.83,2.00,0.00,card,in_store
+CM-20260423-0074,2026-04-23 18:18:29,2026-04-23,R2,Jamal,MEA-CHICK-BRST,Chicken Breast lb,Meat,Poultry,8,8.99,5.74,0.00,0.00,card,in_store
+CM-20260424-0075,2026-04-24 08:51:18,2026-04-24,R1,Maria,DAI-MILK-1GAL,Organic Whole Milk 1 gal,Dairy,Milk,8,5.49,3.42,0.00,0.00,card,in_store
+CM-20260424-0076,2026-04-24 13:26:05,2026-04-24,R2,Jamal,PRO-APPLE-HC,Honeycrisp Apples lb,Produce,Fruit,12,1.99,1.04,0.00,0.00,cash,in_store
+CM-20260424-0077,2026-04-24 20:09:48,2026-04-24,R2,Jamal,FRO-PIZZA-PEP,Frozen Pepperoni Pizza,Frozen,Pizza,7,8.49,4.92,0.00,0.00,card,in_store
+CM-20260425-0078,2026-04-25 10:11:07,2026-04-25,R1,Anika,BAK-BREAD-SOUR,Sourdough Bread,Bakery,Bread,10,5.99,2.18,0.00,0.00,card,in_store
+CM-20260425-0079,2026-04-25 15:54:22,2026-04-25,R2,Jamal,PRE-SALAD-CAESAR,Caesar Salad Kit,Prepared Foods,Salads,12,5.99,2.93,0.00,0.00,online,pickup
+CM-20260425-0080,2026-04-25 19:48:37,2026-04-25,R2,Jamal,FRO-ICECRM-VAN,Vanilla Ice Cream,Frozen,Dessert,9,6.99,3.91,0.00,0.00,card,in_store
+CM-20260426-0081,2026-04-26 09:23:59,2026-04-26,R1,Maria,PRO-BANANA-LB,Bananas,Produce,Fruit,18,0.69,0.34,0.00,0.00,cash,in_store
+CM-20260426-0082,2026-04-26 12:36:41,2026-04-26,R2,Jamal,PRE-SAND-TURK,Turkey Sandwich,Prepared Foods,Sandwiches,18,7.99,3.42,0.00,0.00,online,delivery
+CM-20260426-0083,2026-04-26 17:27:20,2026-04-26,R2,Jamal,MEA-GROUND-BEEF,Ground Beef lb,Meat,Beef,9,7.99,5.08,0.00,0.00,card,in_store
+CM-20260427-0084,2026-04-27 08:14:04,2026-04-27,R1,Maria,DAI-YOG-GRK,Greek Yogurt,Dairy,Yogurt,14,1.89,0.92,0.00,0.00,card,in_store
+CM-20260427-0085,2026-04-27 13:49:16,2026-04-27,R2,Jamal,HOU-DETER-64,Laundry Detergent 64 oz,Household,Laundry,3,13.99,8.36,0.00,2.58,card,in_store
+CM-20260427-0086,2026-04-27 18:38:45,2026-04-27,R2,Jamal,BEV-SPARK-12,Sparkling Water 12 pk,Beverages,Water,7,6.49,3.62,0.00,0.00,card,in_store
+CM-20260428-0087,2026-04-28 07:58:28,2026-04-28,R1,Maria,PAN-COFFEE-12,Ground Coffee 12 oz,Pantry,Coffee,5,12.99,6.72,0.00,0.00,card,in_store
+CM-20260428-0088,2026-04-28 12:08:54,2026-04-28,R1,Maria,PRE-SALAD-CAESAR,Caesar Salad Kit,Prepared Foods,Salads,14,5.99,2.93,1.50,0.00,online,pickup
+CM-20260428-0089,2026-04-28 17:51:39,2026-04-28,R2,Jamal,MEA-SALMON-LB,Atlantic Salmon lb,Meat,Seafood,5,14.99,9.74,0.00,0.00,card,in_store
+CM-20260429-0090,2026-04-29 08:33:11,2026-04-29,R1,Anika,DAI-EGGS-12,Free Range Eggs 12 ct,Dairy,Eggs,10,5.79,3.58,0.00,0.00,card,in_store
+CM-20260429-0091,2026-04-29 14:17:46,2026-04-29,R2,Jamal,SNK-COOKIE-CHOC,Chocolate Chip Cookies,Snacks,Cookies,10,4.99,2.15,0.00,0.00,card,in_store
+CM-20260429-0092,2026-04-29 19:03:30,2026-04-29,R2,Jamal,BEV-BEER-IPA6,Local IPA 6 pk,Beverages,Beer,6,11.99,7.25,0.00,3.69,card,in_store
+CM-20260430-0093,2026-04-30 08:06:42,2026-04-30,R1,Maria,DAI-MILK-1GAL,Organic Whole Milk 1 gal,Dairy,Milk,9,5.49,3.42,0.00,0.00,card,in_store
+CM-20260430-0094,2026-04-30 12:21:33,2026-04-30,R2,Jamal,PRE-SAND-TURK,Turkey Sandwich,Prepared Foods,Sandwiches,20,7.99,3.42,0.00,0.00,online,delivery
+CM-20260430-0095,2026-04-30 18:46:14,2026-04-30,R2,Jamal,MEA-CHICK-BRST,Chicken Breast lb,Meat,Poultry,10,8.99,5.74,0.00,0.00,card,in_store

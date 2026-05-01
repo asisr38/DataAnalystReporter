@@ -1,0 +1,7 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title">
+  <title id="title">Insights icon</title>
+  <rect width="64" height="64" rx="16" fill="#EDE9FE"/>
+  <path d="M32 15C23.7157 15 17 21.7157 17 30C17 35.3993 19.8535 40.1303 24.1362 42.7733L25 50H39L39.8638 42.7733C44.1465 40.1303 47 35.3993 47 30C47 21.7157 40.2843 15 32 15Z" fill="white" stroke="#7C3AED" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M27 50H37" stroke="#7C3AED" stroke-width="4" stroke-linecap="round"/>
+  <path d="M28 30L32 24L36 30L32 36L28 30Z" fill="#F8FAFC" stroke="#2563EB" stroke-width="3" stroke-linejoin="round"/>
+</svg>

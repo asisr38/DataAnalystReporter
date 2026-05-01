@@ -1,0 +1,39 @@
+{
+  "name": "data-analyst-reporter",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "test": "vitest run",
+    "video:studio": "remotion studio src/remotion/index.ts",
+    "video:still": "remotion still src/remotion/index.ts ExecutiveDemo --scale=0.25 --frame=120",
+    "video:render": "remotion render src/remotion/index.ts ExecutiveDemo dist/executive-demo.mp4"
+  },
+  "dependencies": {
+    "@react-pdf/renderer": "^4.5.1",
+    "@tailwindcss/vite": "^4.2.4",
+    "@vitejs/plugin-react": "^5.0.4",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "lucide-react": "^0.545.0",
+    "papaparse": "^5.5.3",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1",
+    "remotion": "^4.0.390",
+    "recharts": "^3.2.1",
+    "tailwind-merge": "^3.5.0",
+    "tailwindcss": "^4.2.4",
+    "typescript": "^5.9.3",
+    "vite": "^7.1.10"
+  },
+  "devDependencies": {
+    "@types/papaparse": "^5.5.2",
+    "@types/react": "^19.2.7",
+    "@types/react-dom": "^19.2.3",
+    "@remotion/cli": "^4.0.390",
+    "vitest": "^3.2.4"
+  }
+}

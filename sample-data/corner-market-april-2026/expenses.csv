@@ -1,0 +1,25 @@
+expense_id,paid_at,vendor,category,description,amount,payment_method,recurring,notes
+EXP-20260401-001,2026-04-01,Metro Foods Wholesale,Wholesale Inventory,Dairy and pantry restock,1842.36,ach,false,Weekly main supplier order
+EXP-20260401-002,2026-04-01,Main Street Properties,Rent,Store rent April allocation,4200.00,ach,true,Monthly lease payment
+EXP-20260402-003,2026-04-02,Fresh Valley Produce,Wholesale Inventory,Produce delivery,728.94,ach,false,Higher banana and avocado volume
+EXP-20260403-004,2026-04-03,QuickBooks,Software,Accounting subscription,45.00,card,true,Monthly software
+EXP-20260404-005,2026-04-04,City Electric,Utilities,Electricity and refrigeration,812.77,ach,true,Higher usage from freezer case
+EXP-20260405-006,2026-04-05,Local Print Shop,Marketing,Weekend flyer printing,165.00,card,false,Promoted prepared foods and dairy
+EXP-20260406-007,2026-04-06,Payroll Batch 14,Labor,Wages for week ending Apr 5,3184.50,ach,false,Includes weekend cashier coverage
+EXP-20260407-008,2026-04-07,DoorDash Merchant,Delivery Fees,Delivery commission and service fees,286.43,ach,false,Prepared food delivery orders
+EXP-20260408-009,2026-04-08,Metro Foods Wholesale,Wholesale Inventory,Meat and frozen restock,2196.18,ach,false,Chicken and salmon reorder
+EXP-20260410-010,2026-04-10,Shop Supplies Co.,Supplies,Receipt paper bags labels,238.64,card,false,Front register supplies
+EXP-20260411-011,2026-04-11,City Water,Utilities,Water and sewer,184.22,ach,true,Monthly utility bill
+EXP-20260413-012,2026-04-13,Payroll Batch 15,Labor,Wages for week ending Apr 12,3418.75,ach,false,Includes overtime for Saturday
+EXP-20260414-013,2026-04-14,CoolTech Repair,Repairs,Freezer case service call,475.00,card,false,Possible cause of elevated electricity
+EXP-20260415-014,2026-04-15,Fresh Valley Produce,Wholesale Inventory,Produce delivery,846.38,ach,false,Added greens and apples
+EXP-20260417-015,2026-04-17,Square,POS Fees,Card processing and POS fees,394.81,ach,false,Fees vary with card volume
+EXP-20260420-016,2026-04-20,Payroll Batch 16,Labor,Wages for week ending Apr 19,3362.25,ach,false,Normal weekly labor
+EXP-20260421-017,2026-04-21,Metro Foods Wholesale,Wholesale Inventory,Dairy frozen and beverages,2489.73,ach,false,Large holiday-weekend reorder
+EXP-20260422-018,2026-04-22,Neighborhood Security,Insurance,Liability insurance premium,326.00,ach,true,Monthly policy
+EXP-20260424-019,2026-04-24,DoorDash Merchant,Delivery Fees,Delivery commission and service fees,352.67,ach,false,Delivery demand increased
+EXP-20260425-020,2026-04-25,Sanitation Services,Waste,Trash and recycling pickup,154.00,ach,true,Monthly pickup
+EXP-20260427-021,2026-04-27,Payroll Batch 17,Labor,Wages for week ending Apr 26,3596.00,ach,false,Busy weekend coverage
+EXP-20260428-022,2026-04-28,Fresh Valley Produce,Wholesale Inventory,Produce delivery,903.12,ach,false,Restocked bananas apples spinach
+EXP-20260429-023,2026-04-29,Local Radio Co.,Marketing,Two-week local radio promotion,420.00,card,false,Prepared lunch promotion
+EXP-20260430-024,2026-04-30,Metro Foods Wholesale,Wholesale Inventory,Month-end dairy and meat restock,2376.44,ach,false,Prepare for first May weekend

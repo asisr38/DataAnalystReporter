@@ -1,0 +1,20 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Data Analyst Reporter app icon</title>
+  <desc id="desc">A high-resolution app icon with a report page, bar chart, and insight spark.</desc>
+  <rect width="512" height="512" rx="118" fill="url(#bg)"/>
+  <path d="M155 105H309L378 174V382C378 405.196 359.196 424 336 424H155C131.804 424 113 405.196 113 382V147C113 123.804 131.804 105 155 105Z" fill="white" fill-opacity="0.96"/>
+  <path d="M309 105V164C309 172.837 316.163 180 325 180H378" fill="#DBEAFE"/>
+  <path d="M176 335V274" stroke="#2563EB" stroke-width="32" stroke-linecap="round"/>
+  <path d="M245 335V223" stroke="#0F766E" stroke-width="32" stroke-linecap="round"/>
+  <path d="M314 335V250" stroke="#D97706" stroke-width="32" stroke-linecap="round"/>
+  <path d="M172 181H264" stroke="#172033" stroke-opacity="0.22" stroke-width="20" stroke-linecap="round"/>
+  <path d="M172 230H226" stroke="#172033" stroke-opacity="0.16" stroke-width="20" stroke-linecap="round"/>
+  <path d="M382 84L397 123L436 138L397 153L382 192L367 153L328 138L367 123L382 84Z" fill="#F8FAFC" stroke="#7C3AED" stroke-width="12" stroke-linejoin="round"/>
+  <defs>
+    <linearGradient id="bg" x1="72" y1="54" x2="448" y2="469" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2563EB"/>
+      <stop offset="0.52" stop-color="#7C3AED"/>
+      <stop offset="1" stop-color="#0F766E"/>
+    </linearGradient>
+  </defs>
+</svg>
